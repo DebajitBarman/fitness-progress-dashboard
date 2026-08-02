@@ -1,16 +1,141 @@
-# React + Vite
+# 🏋️ Fitness Progress Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive fitness tracking web application built with React.js that helps users monitor workouts, calories, weight progress, water intake, and weekly fitness goals.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 https://fitness-progress-dashboard-nu.vercel.app
 
-## React Compiler
+## 📂 GitHub Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 https://github.com/DebajitBarman/fitness-progress-dashboard
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- Responsive Dashboard
+- Workout Management (Create, Update & Delete)
+- Weekly Goal Tracking
+- Daily Water Intake Tracking
+- BMI Calculator
+- Weight Progress Visualization
+- Calories Burned Analytics
+- Workout History
+- Achievement System
+- Weekly Challenge Tracker
+- Local Storage Persistence
+- Fully Responsive UI
+
+---
+
+## 📸 Screenshots
+
+### Dashboard
+
+![Dashboard](screenshots/Dashboard1.png)
+![Dashboard](screenshots/Dashboard2.png)
+
+### Workouts
+
+![Workout](screenshots/Workouts.png)
+
+### Progress
+
+![Progress](screenshots/Progress.png)
+
+### Goals
+
+![Goals](screenshots/Goals.png)
+
+### Achievements
+
+![Achievements](screenshots/Achievements.png)
+
+### History
+
+![History](screenshots/History.png)
+
+### Profile
+
+![Profile](screenshots/Profile.png)
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+- React.js
+- JavaScript (ES6+)
+- Vite
+- Tailwind CSS
+- React Router DOM
+- Recharts
+- Lucide React
+
+### Storage
+
+- Local Storage
+
+### Deployment
+
+- Vercel
+
+---
+
+## 📦 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/DebajitBarman/fitness-progress-dashboard.git
+```
+
+Go to project directory
+
+```bash
+cd fitness-progress-dashboard
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start development server
+
+```bash
+npm run dev
+```
+
+Build project
+
+```bash
+npm run build
+```
+
+---
+
+## 📈 Future Improvements
+
+- User Authentication
+- Cloud Database Integration
+- Dark Mode
+- Nutrition Tracking
+- Exercise Recommendations
+- Mobile App Version
+
+---
+
+## 👨‍💻 Author
+
+**Debajit Barman**
+
+GitHub:
+🔗 https://github.com/DebajitBarman
+
+LinkedIn:
+🔗 https://www.linkedin.com/in/debajit-barman-963250298
+
